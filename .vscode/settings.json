@@ -1,0 +1,13 @@
+{
+  "python.languageServer": "Pylance",
+  "editor.formatOnSave": true,
+  "python.formatting.provider": "black",
+  "editor.suggestSelection": "first",
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": false
+  },
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1000
+}
