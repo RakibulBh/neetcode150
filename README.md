@@ -51,7 +51,7 @@ This repository contains my solutions and learnings from LeetCode problems, orga
 - **Problems Solved:** 1
 - **Key Learnings:**
   1. curr = head is used because you want to return the head at the end of the linkedlist, if you use head directly it gets overwritten to none
-  2.
+  2. dummy nodes are used in order to pick the head of the newly created linkedlist this is because it helps us handle choosing the head better, the merging starts from dummy.next
   3.
 
 ### Trees
