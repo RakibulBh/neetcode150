@@ -26,7 +26,7 @@ This repository contains my solutions and learnings from LeetCode problems, orga
 
 - **Problems Solved:** 0
 - **Key Learnings:**
-  1.
+  1. Always check to shift the left pointer until a condition is valid if appropriate
   2.
   3.
 
