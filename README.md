@@ -53,15 +53,15 @@ This repository contains my solutions and learnings from LeetCode problems, orga
   1. curr = head is used because you want to return the head at the end of the linkedlist, if you use head directly it gets overwritten to none
   2. dummy nodes are used in order to pick the head of the newly created linkedlist this is because it helps us handle choosing the head better, the merging starts from dummy.next
   3. in hasCycle, there's no point of checking slow because fast will always hit end of cycle first, the check is redundant.
-  4. 
+  4.
 
 ### Trees
 
 - **Problems Solved:** 0
 - **Key Learnings:**
-  1.
-  2.
-  3.
+  1. Evaluate whether you need to count edges or nodes, they differ!
+  2. Depth and Height are different: Depth measures how far down the root you are, the height is the number of edges from a node to the deepest leaf
+  3. Top-Down vs Bottom-Up: Top Down for depth because each node's depth depends on the parent's depth or when an accumulation is needed. Use Bottom-up when you need information about the descendants at the current node
 
 ### Tries
 
